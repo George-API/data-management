@@ -162,6 +162,8 @@ A record is information created or received as evidence of a business activity. 
 - **Naming conventions**: Consistent, sortable names (e.g., `YYYY-MM-DD_topic_version`)
 - **Single source of truth**: Link, don't attach; avoid duplicate copies across email and drives
 
+> **Note**: For information architecture of data assets (Unity Catalog, Power BI), see [Information Architecture](../platform/information_architecture.md).
+
 ---
 
 ## 8. Metadata, Taxonomy & Findability

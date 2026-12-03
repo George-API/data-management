@@ -318,5 +318,5 @@
 
 ---
 
-> **Note**: For general analytics engineering patterns, see [Analytics Engineering](../core/analytics_eng.md). For Power BI reporting practices, see [Enterprise Reporting](https://github.com/George-API/enterprise-strategy/blob/main/project_management/concepts/reporting.md). For Fabric platform and architecture, see [Fabric](fabric.md).
+> **Note**: For general analytics engineering patterns, see [Analytics Engineering](../core/analytics_eng.md). For Power BI reporting practices, see [Enterprise Reporting](https://github.com/George-API/enterprise-strategy/blob/main/project_management/concepts/reporting.md). For Fabric platform and architecture, see [Fabric](fabric.md). For workspace, semantic model and asset organization, see [Information Architecture](information_architecture.md).
 

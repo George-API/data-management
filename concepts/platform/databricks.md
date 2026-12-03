@@ -373,3 +373,6 @@
 - Retention policies per zone (Bronze/Silver/Gold)
 - Workspace-level access controls and audit logs
 
+---
+
+> **Note**: For Unity Catalog namespace design, naming, tagging and Power BI integration, see [Information Architecture](information_architecture.md).
