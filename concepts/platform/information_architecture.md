@@ -336,4 +336,4 @@ Power BI / Fabric
 
 > **Verify**: Unity Catalog, Fabric and Power BI features (metric views, ABAC, governed tags, mirroring, Publish to Power BI) evolve quickly and some may be in preview. Confirm availability against current Databricks and Microsoft documentation.
 
-> **Related**: [Databricks](databricks.md) · [Power BI](powerbi.md) · [Fabric](fabric.md) · [Data Governance](../core/governance.md) · [Information Management](../core/information_management.md) · [Analytics Engineering](../core/analytics_eng.md) · [Data Security](../core/security.md)
+> **Related**: [Databricks](databricks.md) · [Power BI](powerbi.md) · [Fabric](fabric.md) · [Data Governance](../core/governance.md) · [Information Management](../core/information_management.md) · [Databricks Information Management](databricks_information_management.md) · [Analytics Engineering](../core/analytics_eng.md) · [Data Security](../core/security.md)

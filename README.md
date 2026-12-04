@@ -52,6 +52,7 @@ Data management concepts for enterprise environments, aligned to DAMA-DMBOK and 
 | [streaming](concepts/platform/streaming.md) | Real-time streaming (Azure, Fabric, Databricks) |
 | [powerbi](concepts/platform/powerbi.md) | Power BI modelling and optimization |
 | [information_architecture](concepts/platform/information_architecture.md) | Structuring, naming, securing and distributing data assets across Unity Catalog and Power BI |
+| [databricks_information_management](concepts/platform/databricks_information_management.md) | Classification, retention and disposition, deletion requests, legal holds, audit evidence and records in volumes on Databricks |
 
 ---
 

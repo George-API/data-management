@@ -375,4 +375,4 @@
 
 ---
 
-> **Note**: For Unity Catalog namespace design, naming, tagging and Power BI integration, see [Information Architecture](information_architecture.md).
+> **Note**: For Unity Catalog namespace design, naming, tagging and Power BI integration, see [Information Architecture](information_architecture.md). For retention, deletion requests, legal holds and audit evidence, see [Databricks Information Management](databricks_information_management.md).
